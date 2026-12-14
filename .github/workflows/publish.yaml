@@ -28,7 +28,7 @@ jobs:
         uses: docker/setup-qemu-action@v4.4.0
       - name: Build Image
         id: build-image
-        uses: redhat-actions/buildah-build@v3.1.0
+        uses: redhat-actions/buildah-build@v3.2.0
         with:
           tags: >-
             ${{ steps.recase.outputs.lowercase }}:latest
